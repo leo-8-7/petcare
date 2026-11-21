@@ -3,7 +3,7 @@ Projeto desenvolvido no âmbito da unidade curricular de Programação Web - Cli
 
 # Grupo
 - Afonso Coimbra Guedes a22608520,
-- André a226,
+- André Fernandes,
 - Maria Leonor Pacheco Pereira a22604558,
 - Valódia Júnior Pedro Quizunda a22608605,
 
