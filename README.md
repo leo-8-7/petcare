@@ -5,7 +5,7 @@ Projeto desenvolvido no âmbito da unidade curricular de Programação Web - Cli
 - Afonso Coimbra Guedes a22608520,
 - André a226,
 - Maria Leonor Pacheco Pereira a22604558,
-- Valódia Pedro Quizunda a22608605,
+- Valódia Júnior Pedro Quizunda a22608605,
 
 # Tema
 PetCare — Serviços e produtos dedicados ao cuidado e bem-estar de animais de estimação.
