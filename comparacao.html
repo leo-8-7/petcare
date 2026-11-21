@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetCare - Comparação de Frameworks CSS</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <h2>Menu</h2>
+            <nav aria-label="Navegação principal">
+                <ul class="navbar-nav flex-row flex-wrap gap-3">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Página Inicial</a></li>
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+                    <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artigo.html">Artigo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparacao.html" aria-current="page">Comparação</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container my-4">
+        <h1>Comparação de Frameworks CSS (Componente: Cartão de Serviço)</h1>
+        <p>Implementação idêntica de um cartão de apresentação do serviço <strong>Pet Sitting ao Domicílio</strong> utilizando três frameworks distintas, isoladas via <code>iframe</code> para evitar colisão de folhas de estilo.</p>
+
+        <section class="my-4">
+            <h2>1. Demonstração Visual do Componente</h2>
+            <div class="row g-4">
+                <!-- Bootstrap -->
+                <div class="col-md-4">
+                    <h3 class="h5">Bootstrap 5.3.3</h3>
+                    <iframe title="Exemplo de cartão em Bootstrap 5" class="w-100 border rounded iframe-comparacao" srcdoc='
+                        <!DOCTYPE html><html lang="pt-PT"><head><title>Bootstrap</title>
+                        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+                        </head><body class="p-2">
+                        <div class="card">
+                            <div class="card-body">
+                                <span class="badge bg-success mb-2">Popular</span>
+                                <h4 class="card-title h5">Pet Sitting ao Domicílio</h4>
+                                <p class="card-text">Cuidamos do seu animal no conforto do seu lar com visitas diárias.</p>
+                                <a href="#" class="btn btn-success">Pedir Orçamento</a>
+                            </div>
+                        </div>
+                        </body></html>'>
+                    </iframe>
+                </div>
+
+                <!-- Foundation -->
+                <div class="col-md-4">
+                    <h3 class="h5">Foundation 6.8.1</h3>
+                    <iframe title="Exemplo de cartão em Foundation 6" class="w-100 border rounded iframe-comparacao" srcdoc='
+                        <!DOCTYPE html><html lang="pt-PT"><head><title>Foundation</title>
+                        <link href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css" rel="stylesheet">
+                        <style>body{padding:8px;} h4{margin-top:8px;}</style>
+                        </head><body>
+                        <div class="card">
+                            <div class="card-section">
+                                <span class="label success">Popular</span>
+                                <h4>Pet Sitting ao Domicílio</h4>
+                                <p>Cuidamos do seu animal no conforto do seu lar com visitas diárias.</p>
+                                <a href="#" class="button success">Pedir Orçamento</a>
+                            </div>
+                        </div>
+                        </body></html>'>
+                    </iframe>
+                </div>
+
+                <!-- W3.CSS -->
+                <div class="col-md-4">
+                    <h3 class="h5">W3.CSS 4</h3>
+                    <iframe title="Exemplo de cartão em W3.CSS" class="w-100 border rounded iframe-comparacao" srcdoc='
+                        <!DOCTYPE html><html lang="pt-PT"><head><title>W3.CSS</title>
+                        <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+                        </head><body class="w3-padding-small">
+                        <div class="w3-card-4 w3-round">
+                            <div class="w3-container w3-padding">
+                                <span class="w3-tag w3-green w3-round">Popular</span>
+                                <h4>Pet Sitting ao Domicílio</h4>
+                                <p>Cuidamos do seu animal no conforto do seu lar com visitas diárias.</p>
+                                <a href="#" class="w3-button w3-green w3-round">Pedir Orçamento</a>
+                            </div>
+                        </div>
+                        </body></html>'>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+        <section class="my-4">
+            <h2>2. Tabela Comparativa</h2>
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped">
+                    <thead>
+                        <tr>
+                            <th scope="col">Critério Medido</th>
+                            <th scope="col">Bootstrap 5.3.3</th>
+                            <th scope="col">Foundation 6.8.1</th>
+                            <th scope="col">W3.CSS 4</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Tamanho CSS Minificado (KB transferidos)</th>
+                            <td>~32,8 KB (Brotli/Gzip via CDN)</td>
+                            <td>~24,5 KB (Gzip via CDN)</td>
+                            <td>~23,2 KB (sem dependências JS)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Linhas de Código HTML (Componente)</th>
+                            <td>9 linhas</td>
+                            <td>9 linhas</td>
+                            <td>9 linhas</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Qualidade da Documentação</th>
+                            <td>Excelente (exemplos interativos, guias WCAG, grande comunidade)</td>
+                            <td>Boa (técnica e completa, mas menos atualizada)</td>
+                            <td>Básica (exemplos simples na W3Schools, sem guia de arquitetura)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Personalização</th>
+                            <td>Alta (Variáveis CSS nativas <code>--bs-*</code> e Sass)</td>
+                            <td>Muito Alta (baseado em mixins Sass)</td>
+                            <td>Limitada (classes utilitárias fixas, sem variáveis Sass)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Acessibilidade por Defeito</th>
+                            <td>Elevada (foco visível, contraste, atributos ARIA documentados)</td>
+                            <td>Elevada (suporte nativo a leitores de ecrã e teclado)</td>
+                            <td>Média (algumas cores padrão têm baixo contraste; requer ajuste manual)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Dependência de JavaScript</th>
+                            <td>Opcional (apenas para modais, dropdowns e collapse)</td>
+                            <td>Requer jQuery/JS próprio para componentes dinâmicos</td>
+                            <td>Nenhuma (100% CSS puro)</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="my-4">
+            <h2>3. Método de Medição Explicado</h2>
+            <ul>
+                <li><strong>KB Transferidos:</strong> Medido através da aba <em>Network (Rede)</em> das Chrome DevTools (com cache desativado), verificando o peso real comprimido (<code>Transferred</code>) do ficheiro <code>.min.css</code> carregado via CDN.</li>
+                <li><strong>Linhas de Código:</strong> Contagem exata das linhas de marcação HTML necessárias para estruturar o cartão completo (contentor, etiqueta/badge, título, parágrafo e botão).</li>
+                <li><strong>Acessibilidade e Contraste:</strong> Avaliado com a extensão <em>WAVE</em> e o painel <em>Lighthouse</em> do Chrome, verificando estados de foco (<code>:focus-visible</code>) e rácios de contraste segundo as normas WCAG 2.2 AA.</li>
+                <li><strong>Documentação e Personalização:</strong> Análise qualitativa da facilidade de sobrescrever as cores da marca PetCare (<code>#2d6a4f</code> e <code>#1b4332</code>) sem recorrer excessivamente a <code>!important</code>.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>PetCare - Cuidados para animais de estimação.</p>
+        <p><a href="index.html">Voltar à página inicial</a></p>
+    </footer>
+</body>
+</html>

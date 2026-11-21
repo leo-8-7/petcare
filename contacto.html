@@ -11,21 +11,21 @@
     <header class="navbar navbar-expand-lg">
         <div class="container-fluid">
             <h2>Menu</h2>
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul class="navbar-nav flex-row flex-wrap gap-3">
                     <li class="nav-item"><a class="nav-link" href="index.html">Página Inicial</a></li>
-                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>                
+                    <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
                     <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="artigo.html">Artigo</a></li>                
-                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contactos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="artigo.html">Artigo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html" aria-current="page">Contactos</a></li>
                     <li class="nav-item"><a class="nav-link" href="sobre.html">Sobre nós</a></li>
+                    <li class="nav-item"><a class="nav-link" href="comparacao.html">Comparação</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-
-    <main>
+    <main class="container my-4">
         <h1>Contacte a PetCare</h1>
 
         <p>
@@ -36,7 +36,6 @@
         <section>
             <h3>Legenda</h3>
             <p>* Campo <strong>obrigatório</strong></p>
-            
         </section>
 
         <section>
@@ -46,14 +45,12 @@
 
                 <p>
                     <label for="nome">Nome*:</label>
-                    <input type="text" id="nome" name="nome"
-                           required>
+                    <input type="text" id="nome" name="nome" required>
                 </p>
 
                 <p>
                     <label for="email">Email*:</label>
-                    <input type="email" id="email" name="email"
-                           required>
+                    <input type="email" id="email" name="email" required>
                 </p>
 
                 <p>
@@ -62,11 +59,17 @@
                 </p>
 
                 <p>
-                    <label for="assunto">Assunto:</label>
+                    <label for="data">Data pretendida:</label>
+                    <input type="date" id="data" name="data">
+                </p>
+
+                <p>
+                    <label for="assunto">Assunto*:</label>
                     <select id="assunto" name="assunto" required>
                         <option value="">Selecione uma opção</option>
                         <option value="pet-sitting">Pet sitting</option>
                         <option value="passeios">Passeios de cães</option>
+                        <option value="grooming">Banho e tosa</option>
                         <option value="outros">Outros assuntos</option>
                     </select>
                 </p>
@@ -83,26 +86,22 @@
 
                 <p>
                     <label for="mensagem">Mensagem*:</label>
-                    <textarea id="mensagem" name="mensagem"
-                              rows="5" required></textarea>
+                    <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
                 </p>
 
-                <p>
-                    <input type="checkbox" id="privacidade"
-                           name="privacidade" required>
-                    <label for="privacidade">
+                <p class="d-flex align-items-center gap-2">
+                    <input type="checkbox" id="privacidade" name="privacidade" required>
+                    <label for="privacidade" class="mb-0">
                         Confirmo que li a informação de privacidade.*
                     </label>
                 </p>
 
-                <button type="submit">Enviar mensagem</button>
+                <button type="submit" class="btn btn-primary">Enviar mensagem</button>
 
             </form>
         </section>
-        
-        
-        
-        <section>
+
+        <section class="mt-4">
             <h2>Outras formas de contacto</h2>
             <p>Email: geral@petcare.pt</p>
             <p>Telefone: 912 345 678</p>

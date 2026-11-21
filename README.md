@@ -1,25 +1,28 @@
-# petcare
-Projeto desenvolvido no âmbito da unidade curricular de Programação Web - Cliente.
+# PetCare
+Projeto desenvolvido no âmbito da unidade curricular de Programação Web - Cliente (ISLA Gaia).
+
+# Grupo
+- Afonso Coimbra Guedes a22608520, Valódia
 
 # Tema
-PetCare - serviços de cuidados para animais de estimação.
+PetCare — Serviços e produtos dedicados ao cuidado e bem-estar de animais de estimação.
 
 # Público-alvo
-Pessoas que têm animais de estimação e procuram serviços para os seus animais.
+Tutores de animais de estimação (cães, gatos e outros) que procuram serviços de apoio domiciliário, passeios, higiene e produtos de qualidade.
 
 # Objetivo
-Desenvolver um sítio Web responsivo e acessível para apresentar os serviços da PetCare e disponibilizar informação aos utilizadores
+Desenvolver um sítio Web responsivo, semântico e acessível (WCAG 2.2) para apresentar os serviços e produtos da PetCare, incluindo um artigo técnico sobre Inteligência Artificial aplicada à acessibilidade Web.
 
-#Tecnologias
-- HTML
-- CSS
-- JavaScript
+# Tecnologias e Framework
+- HTML5
+- CSS3
 - Bootstrap (Versão: 5.3.3)
 
-# Páginas previstas
-- Página inicial
-- Serviços
-- Sobre nós
-- Contacto
-- Artigo
-- Acessibilidade
+# Páginas do Sítio
+- Página Inicial (`index.html`)
+- Serviços (`servicos.html`)
+- Produtos (`produtos.html`)
+- Artigo (`artigo.html`)
+- Contactos (`contacto.html`)
+- Sobre nós (`sobre.html`)
+- Comparação de Frameworks (`comparacao.html`)

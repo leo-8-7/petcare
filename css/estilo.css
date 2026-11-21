@@ -97,7 +97,8 @@ header .nav-link {
 }
 
 header .nav-link:hover,
-header .nav-link:focus {
+header .nav-link:focus,
+header .nav-link[aria-current="page"] {
     color: #ffffff !important;
     text-decoration: underline !important;
 }
@@ -190,12 +191,14 @@ footer a {
 .btn-primary {
     background-color: #2d6a4f !important;
     border-color: #2d6a4f !important;
+    color: #ffffff !important;
 }
 
 .btn-primary:hover,
 .btn-primary:focus {
     background-color: #1b4332 !important;
     border-color: #1b4332 !important;
+    color: #ffffff !important;
 }
 
 .card {
@@ -207,8 +210,11 @@ footer a {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05) !important;
 }
 
-/* ================================= box ================================= */
+.iframe-comparacao {
+    height: 310px;
+}
 
+/* ================================= Modelo de Caixa e Formulários ================================= */
 *, *::before, *::after {
     box-sizing: border-box;
 }
@@ -241,7 +247,6 @@ summary {
     cursor: pointer;
 }
 
-
 form p {
     margin-bottom: 15px;
 }
@@ -253,7 +258,12 @@ label {
     color: #2d6a4f;
 }
 
-input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select,
+textarea {
     width: 100%;
     padding: 10px;
     border: 1px solid #d8dad8;
@@ -276,7 +286,6 @@ button[type="submit"]:hover {
     background-color: #1b4332;
 }
 
-
 a:focus-visible,
 input:focus-visible,
 select:focus-visible,
@@ -286,7 +295,14 @@ button:focus-visible {
     outline-offset: 2px;
 }
 
-/* ================================= Índice ================================= */
+/* ================================= Índice do Artigo ================================= */
+#indice {
+    background-color: #f4f6f4;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #d8dad8;
+}
 
 #indice a {
     color: #2d6a4f;
@@ -302,6 +318,7 @@ button:focus-visible {
     gap: 5px;
 }
 
+/* ================================= Media Queries (Mobile-First) ================================= */
 @media (min-width: 480px) {
     .image-row {
         grid-template-columns: repeat(2, minmax(0, 1fr));
