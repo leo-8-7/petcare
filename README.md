@@ -48,60 +48,15 @@ petcare-main/
 └── sitemap/                # Mapa de navegação do website
 
 
-# Instruções de Execução Local
-
-1. Clonar o repositório:
-
-git clone https://github.com/seu-utilizador/petcare.git
-
-2. Aceder à pasta do projeto:
-
-cd petcare
-
-3. Abrir no navegador:
-
-Pode abrir diretamente o ficheiro index.html em qualquer navegador moderno (Chrome, Firefox, Edge, Safari) ou utilizar uma extensão como o Live Server no Visual Studio Code para visualizar com recarregamento automático.
 
 # Contribuição Individual de Cada Elemento
 
 O projeto foi desenvolvido de forma colaborativa e transversal, com todos os elementos a participar ativamente nas várias fases do desenvolvimento (planeamento, estruturação HTML, estilização CSS/Bootstrap, programação JavaScript, redação do artigo e auditorias de acessibilidade):
 
-Afonso Coimbra Guedes a22608520: Participação transversal no desenvolvimento das páginas HTML/CSS, integração de componentes responsivos, funcionalidades JavaScript, revisão do artigo e validação/auditoria de acessibilidade.
+Afonso Coimbra Guedes a22608520: correção de bugs e erros no E4, 5 e 7, E7-1 e 4, E2, E6-4 e artigo.
 
-André Fernandes: Participação transversal no desenvolvimento das páginas HTML/CSS, integração de componentes responsivos, funcionalidades JavaScript, revisão do artigo e validação/auditoria de acessibilidade.
+André Fernandes: 
 
-Maria Leonor Pacheco Pereira a22604558: Participação transversal no desenvolvimento das páginas HTML/CSS, integração de componentes responsivos, funcionalidades JavaScript, revisão do artigo e validação/auditoria de acessibilidade.
+Maria Leonor Pacheco Pereira a22604558: 
 
-Valódia Júnior Pedro Quizunda a22608605: Participação transversal no desenvolvimento das páginas HTML/CSS, integração de componentes responsivos, funcionalidades JavaScript, revisão do artigo e validação/auditoria de acessibilidade.
-
-# Guião da Apresentação (Defesa Final)
-
-Duração estimada: 8 a 10 minutos
-
-Introdução e Contextualização (1 min)
-
-Apresentação do grupo e do tema PetCare.
-
-Objetivo do projeto: criar uma plataforma acessível, responsiva e intuitiva para tutores de animais de estimação.
-
-Arquitetura e Design Responsivo (2 min)
-
-Demonstração da navegação entre páginas no URL público.
-
-Explicação da abordagem Mobile-First e demonstração prática da adaptação entre ecrãs móveis (360px) e desktop (1280px) através do sistema de grelha do Bootstrap 5.3.3.
-
-Funcionalidades Interativas em JavaScript (2 min)
-
-Demonstração ao vivo das funcionalidades JS implementadas (ex: validação do formulário de contactos, interatividade no catálogo/serviços) e verificação da consola limpa (0 erros).
-
-Acessibilidade, Validação e Auditoria (2 min)
-
-Apresentação dos resultados obtidos nos validadores W3C (0 erros HTML/CSS) e nas métricas do Google Lighthouse (pontuações $\ge 90$ em Acessibilidade e SEO em dispositivos móveis).
-
-Breve resumo das melhorias aplicadas após as auditorias (contraste de cores, atributos alt, alvos de toque $\ge 24\text{px}$ e estrutura semântica).
-
-Artigo Científico e Conclusão (1-2 min)
-
-Síntese das conclusões do artigo sobre o papel da Inteligência Artificial na Acessibilidade Web (vantagens na automação vs. necessidade de revisão humana) e apresentação da versão final publicada em HTML e PDF.
-
-Principais aprendizagens da equipa e encerramento.
+Valódia Júnior Pedro Quizunda a22608605: 
