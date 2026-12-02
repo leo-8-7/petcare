@@ -53,7 +53,7 @@ petcare-main/
 
 O projeto foi desenvolvido de forma colaborativa e transversal, com todos os elementos a participar ativamente nas várias fases do desenvolvimento (planeamento, estruturação HTML, estilização CSS/Bootstrap, programação JavaScript, redação do artigo e auditorias de acessibilidade):
 
-Afonso Coimbra Guedes a22608520: correção de bugs e erros no E4, 5 e 7, E7-1 e 4, E2, E6-4 e artigo.
+Afonso Coimbra Guedes a22608520: correção de bugs e erros no E4, 5 e 7, E7-1 e 4, E2, E6-4 e artigo, E7.
 
 André Fernandes: 
 
