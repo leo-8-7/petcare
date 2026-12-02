@@ -57,6 +57,6 @@ Afonso Coimbra Guedes a22608520: correção de bugs e erros no E4, 5 e 7, E7-1 e
 
 André Fernandes: 
 
-Maria Leonor Pacheco Pereira a22604558: E1: 1, 3 (contacto.html), 4 (2 imgs, alt em todas), 5. E2: 2, 3, 4, 5. E3. E6: 1, 2, 3, 4. E8: 5.
+Maria Leonor Pacheco Pereira a22604558: E1: 1, 3 (contacto.html), 4 (2 imgs, alt em todas), 5. E2: 2, 3, 4, 5. E3. E6: 1, 2, 3. E8: 5.
 
 Valódia Júnior Pedro Quizunda a22608605: 
