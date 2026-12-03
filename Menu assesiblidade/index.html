@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teste - Menu de Acessibilidade</title>
+  
+  <!-- Ligação para o ficheiro CSS externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- =========================================
+       CONTEÚDO DA PÁGINA PARA TESTAR
+       ========================================= -->
+  <main>
+    <h1>Demonstração do Menu de Acessibilidade</h1>
+    <p>Bem-vindo! Esta página serve para testares o funcionamento do widget de acessibilidade.</p>
+    
+    <h2>Teste de Links e Texto</h2>
+    <p>Aqui tens um <a href="#">link de exemplo</a> perdido a meio de uma frase. Tenta ativar a opção <strong>"Destacar Links"</strong>.</p>
+    
+    <h2>Teste de Animação</h2>
+    <div class="box-animada"></div>
+  </main>
+
+
+  <!-- =========================================
+       HTML DO MENU DE ACESSIBILIDADE
+       ========================================= -->
+  <button 
+    id="a11y-trigger" 
+    class="a11y-trigger-btn" 
+    aria-expanded="false" 
+    aria-controls="a11y-menu-dialog" 
+    aria-label="Abrir Menu de Acessibilidade">
+    <span aria-hidden="true">♿</span>
+  </button>
+
+  <div 
+    id="a11y-menu-dialog" 
+    class="a11y-menu hidden" 
+    role="dialog" 
+    aria-modal="true" 
+    aria-labelledby="a11y-menu-title">
+    
+    <div class="a11y-menu-header">
+      <h2 id="a11y-menu-title">Acessibilidade</h2>
+      <button id="a11y-close-btn" aria-label="Fechar Menu">X</button>
+    </div>
+
+    <div class="a11y-menu-content">
+      <button class="a11y-toggle" data-action="toggle-contrast" aria-pressed="false">Alto Contraste</button>
+      <button class="a11y-toggle" data-action="toggle-text-size" aria-pressed="false">Aumentar Texto (150%)</button>
+      <button class="a11y-toggle" data-action="toggle-dyslexia" aria-pressed="false">Modo Dislexia</button>
+      <button class="a11y-toggle" data-action="toggle-animations" aria-pressed="false">Pausar Animações</button>
+      <button class="a11y-toggle" data-action="toggle-highlight-links" aria-pressed="false">Destacar Links</button>
+      
+      <button id="a11y-reset-btn">Repor Definições</button>
+    </div>
+  </div>
+
+  <!-- Ligação para o ficheiro JS externo -->
+  <script src="script.js"></script>
+</body>
+</html>

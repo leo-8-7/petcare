@@ -1,0 +1,170 @@
+/* =========================================
+   ESTILOS DA PÁGINA DE EXEMPLO (Para Testes)
+   ========================================= */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  transition: background-color 0.3s, color 0.3s;
+}
+h1, h2 { color: #222; }
+p { margin-bottom: 1rem; }
+a { color: #0056b3; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.box-animada {
+  width: 50px;
+  height: 50px;
+  background-color: #e74c3c;
+  margin: 20px 0;
+  animation: mover 3s infinite alternate ease-in-out;
+}
+@keyframes mover {
+  0% { transform: translateX(0) rotate(0deg); }
+  100% { transform: translateX(200px) rotate(360deg); background-color: #3498db; }
+}
+
+/* =========================================
+   ESTILOS DO MENU DE ACESSIBILIDADE
+   ========================================= */
+.a11y-trigger-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 9999;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  background-color: #0056b3;
+  color: white;
+  border: 2px solid #fff;
+  font-size: 24px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+}
+.a11y-trigger-btn:hover {
+  transform: scale(1.1);
+}
+.a11y-trigger-btn:focus {
+  outline: 3px solid #ffbf47;
+  outline-offset: 2px;
+}
+
+.a11y-menu {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 320px;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  z-index: 10000;
+  padding: 20px;
+  color: #333;
+}
+.a11y-menu.hidden {
+  display: none;
+}
+
+.a11y-menu-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 10px;
+}
+.a11y-menu-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+#a11y-close-btn {
+  background: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.a11y-toggle, #a11y-reset-btn {
+  display: block;
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 12px;
+  border: 2px solid #0056b3;
+  border-radius: 6px;
+  background: white;
+  color: #0056b3;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.a11y-toggle:focus, #a11y-reset-btn:focus, #a11y-close-btn:focus {
+  outline: 3px solid #ffbf47;
+}
+.a11y-toggle[aria-pressed="true"] {
+  background: #0056b3;
+  color: white;
+}
+#a11y-reset-btn {
+  margin-top: 20px;
+  background: #f8f9fa;
+  border-color: #6c757d;
+  color: #333;
+}
+
+/* =========================================
+   CLASSES MODIFICADORAS (Aplicadas via JS)
+   ========================================= */
+
+/* 1. Alto Contraste */
+body.a11y-high-contrast {
+  background-color: #121212 !important;
+  color: #ffffff !important;
+}
+body.a11y-high-contrast h1, 
+body.a11y-high-contrast h2 { color: #ffffff !important; }
+body.a11y-high-contrast a { color: #ffd700 !important; }
+body.a11y-high-contrast .a11y-menu { background: #222 !important; color: #fff !important; border-color: #444; }
+body.a11y-high-contrast .a11y-toggle { background: #000; border-color: #ffd700; color: #ffd700; }
+body.a11y-high-contrast .a11y-toggle[aria-pressed="true"] { background: #ffd700; color: #000; }
+
+/* 2. Aumentar Texto */
+html.a11y-large-text {
+  font-size: 150% !important; 
+}
+
+/* 3. Fonte Dislexia */
+body.a11y-dyslexia * {
+  font-family: 'Comic Sans MS', 'OpenDyslexic', Arial, sans-serif !important;
+  letter-spacing: 0.15em !important;
+  word-spacing: 0.20em !important;
+  line-height: 1.8 !important;
+}
+
+/* 4. Destacar Links */
+body.a11y-highlight-links a {
+  text-decoration: underline !important;
+  text-decoration-color: #ffd700 !important;
+  text-decoration-thickness: 4px !important;
+  background-color: #000 !important;
+  color: #ffd700 !important;
+  padding: 2px 4px !important;
+  border-radius: 4px;
+}
+
+/* 5. Pausar Animações */
+body.a11y-pause-animations *,
+body.a11y-pause-animations *::before,
+body.a11y-pause-animations *::after {
+  animation-play-state: paused !important;
+  transition: none !important;
+}
