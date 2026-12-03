@@ -1,0 +1,110 @@
+[
+  {
+    "pagina": "index.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:16:44.868Z",
+    "acessibilidade": 100,
+    "seo": 91,
+    "sha256": "b5a40caa8021cbb6e44886da0759f81ad1c4ffd5817f0aa7975a5e410ded9c82",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/index.html"
+  },
+  {
+    "pagina": "servicos.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:16:54.214Z",
+    "acessibilidade": 100,
+    "seo": 91,
+    "sha256": "a430997bd4d3a9a83153ce15ae7e3cf58578897667a65351b776fc47e175b371",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/servicos.html"
+  },
+  {
+    "pagina": "produtos.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:17:01.964Z",
+    "acessibilidade": 100,
+    "seo": 91,
+    "sha256": "1f575ea56f3accd702329a94673044e015cd18ad5c83a1af14712a76e9492fc2",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/produtos.html"
+  },
+  {
+    "pagina": "artigo.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:17:10.519Z",
+    "acessibilidade": 100,
+    "seo": 90,
+    "sha256": "cb815b2186b3de6e4b7445613537438cc7bd8f628fc7a12fff85580692b799a3",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/artigo.html"
+  },
+  {
+    "pagina": "contacto.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:17:18.660Z",
+    "acessibilidade": 100,
+    "seo": 90,
+    "sha256": "d77a14f529078bf555c93b86ae46c806acae552ec3c3542a0126d104dcd5d232",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/contacto.html"
+  },
+  {
+    "pagina": "sobre.html",
+    "ferramenta": "Lighthouse",
+    "versao": "13.6.0",
+    "modo": "mobile",
+    "data": "2026-12-03T02:17:26.062Z",
+    "acessibilidade": 100,
+    "seo": 91,
+    "sha256": "f7bf142c5212820d8aa51ff8d0835d51339c39fc3b9ee14dc055243f33f27a33",
+    "falhas": [
+      {
+        "id": "meta-description",
+        "titulo": "O documento não tem uma meta descrição",
+        "pontuacao": 0
+      }
+    ],
+    "relatorio": "lighthouse/sobre.html"
+  }
+]

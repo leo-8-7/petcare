@@ -1,0 +1,46 @@
+[
+  {
+    "ficheiro": "artigo.html",
+    "sha256": "cb815b2186b3de6e4b7445613537438cc7bd8f628fc7a12fff85580692b799a3"
+  },
+  {
+    "ficheiro": "contacto.html",
+    "sha256": "d77a14f529078bf555c93b86ae46c806acae552ec3c3542a0126d104dcd5d232"
+  },
+  {
+    "ficheiro": "index.html",
+    "sha256": "b5a40caa8021cbb6e44886da0759f81ad1c4ffd5817f0aa7975a5e410ded9c82"
+  },
+  {
+    "ficheiro": "produtos.html",
+    "sha256": "1f575ea56f3accd702329a94673044e015cd18ad5c83a1af14712a76e9492fc2"
+  },
+  {
+    "ficheiro": "servicos.html",
+    "sha256": "a430997bd4d3a9a83153ce15ae7e3cf58578897667a65351b776fc47e175b371"
+  },
+  {
+    "ficheiro": "sobre.html",
+    "sha256": "f7bf142c5212820d8aa51ff8d0835d51339c39fc3b9ee14dc055243f33f27a33"
+  },
+  {
+    "ficheiro": "css/estilo.css",
+    "sha256": "e2e73da6ff4ea7021e5acafbaa5f439ccf633f89355b1affc9f7db1f69ba9d68"
+  },
+  {
+    "ficheiro": "css/personalizacoes.css",
+    "sha256": "3a5e74cd82d1bb724ac04ba72c3744490dd4adf6a561046b844a3c2d4f113a77"
+  },
+  {
+    "ficheiro": "vendor/bootstrap-5.3.9/bootstrap.bundle.min.js",
+    "sha256": "4ad2ad30a7df1fa0a615c4cfeb1aeffbe92019a8dff0262c99464acbd56dca5c"
+  },
+  {
+    "ficheiro": "vendor/bootstrap-5.3.9/bootstrap.min.css",
+    "sha256": "9caac977a0af0c2229abd397eee3345899c4020da2a1a0b711c1cc543fe3719d"
+  },
+  {
+    "ficheiro": "vendor/bootstrap-5.3.9/LICENSE",
+    "sha256": "bc0cd18d94c028f1c0b62ec9fdaddcb9921c1e07c29cf52dc7df8cca9daf2488"
+  }
+]

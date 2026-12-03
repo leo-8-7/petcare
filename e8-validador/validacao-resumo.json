@@ -1,0 +1,92 @@
+[
+  {
+    "ficheiro": "artigo.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "cb815b2186b3de6e4b7445613537438cc7bd8f628fc7a12fff85580692b799a3",
+    "relatorio": "html/artigo.json"
+  },
+  {
+    "ficheiro": "contacto.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "d77a14f529078bf555c93b86ae46c806acae552ec3c3542a0126d104dcd5d232",
+    "relatorio": "html/contacto.json"
+  },
+  {
+    "ficheiro": "index.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "b5a40caa8021cbb6e44886da0759f81ad1c4ffd5817f0aa7975a5e410ded9c82",
+    "relatorio": "html/index.json"
+  },
+  {
+    "ficheiro": "produtos.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "1f575ea56f3accd702329a94673044e015cd18ad5c83a1af14712a76e9492fc2",
+    "relatorio": "html/produtos.json"
+  },
+  {
+    "ficheiro": "servicos.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "a430997bd4d3a9a83153ce15ae7e3cf58578897667a65351b776fc47e175b371",
+    "relatorio": "html/servicos.json"
+  },
+  {
+    "ficheiro": "sobre.html",
+    "tipo": "html",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "f7bf142c5212820d8aa51ff8d0835d51339c39fc3b9ee14dc055243f33f27a33",
+    "relatorio": "html/sobre.json"
+  },
+  {
+    "ficheiro": "css/estilo.css",
+    "tipo": "css",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "e2e73da6ff4ea7021e5acafbaa5f439ccf633f89355b1affc9f7db1f69ba9d68",
+    "relatorio": "css/estilo.json"
+  },
+  {
+    "ficheiro": "css/personalizacoes.css",
+    "tipo": "css",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "3a5e74cd82d1bb724ac04ba72c3744490dd4adf6a561046b844a3c2d4f113a77",
+    "relatorio": "css/personalizacoes.json"
+  },
+  {
+    "ficheiro": "vendor/bootstrap-5.3.9/bootstrap.min.css",
+    "tipo": "css",
+    "ferramenta": "Nu Html Checker W3C",
+    "versao": "26.11.28",
+    "erros": 0,
+    "avisos": 0,
+    "sha256": "9caac977a0af0c2229abd397eee3345899c4020da2a1a0b711c1cc543fe3719d",
+    "relatorio": "css/bootstrap.min.json"
+  }
+]
