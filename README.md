@@ -6,7 +6,7 @@ Projeto desenvolvido no âmbito da unidade curricular de Programação Web - Cli
 
 A PetCare é uma plataforma web responsiva e acessível dedicada à prestação de serviços de cuidados para animais de estimação (como pet sitting, passeios de cães e grooming), catálogo de produtos essenciais e sensibilização para o bem-estar animal.
 
-URL Público: (Inserir aqui o link do GitHub Pages / Netlify após publicação, ex: https://utilizador.github.io/petcare/)
+URL Público: https://leo-8-7.github.io/petcare/
 
 Público-alvo: Tutores e amantes de animais de estimação que procuram serviços de confiança, produtos adequados e informação fidedigna sobre saúde animal.
 
