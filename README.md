@@ -57,7 +57,7 @@ O projeto foi desenvolvido de forma colaborativa e transversal, com todos os ele
 
 Afonso Coimbra Guedes a22608520: correção de bugs e erros no E4, 5 e 7, E7-1 e 4, E2, E6-4 e artigo, E7.
 
-André Fernandes: 22631907(numero provisorio) Sitemap, pagina produtos.html parcialmente, menu de assesiblidade, botao do menu 
+André Fernandes: a22631907(numero provisorio) Sitemap, pagina produtos.html parcialmente, menu de acessibilidade, botão do menu.
 
 Maria Leonor Pacheco Pereira a22604558: E1: 1, 3 (contacto.html), 4 (2 imgs, alt em todas), 5. E2: 2, 3, 4, 5. E3. E6: 1, 2, 3. E8: 5.
 
