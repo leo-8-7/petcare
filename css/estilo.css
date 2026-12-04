@@ -443,3 +443,124 @@ button:focus-visible {
         gap: 24px;
     }
 }
+/* =======================================================
+   MENU DE ACESSIBILIDADE - ESTILOS E REGRAS VISUAIS
+   ======================================================= */
+
+/* 1. Estilo do Botão Flutuante (Bola Azul) */
+.a11y-trigger-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 99999;
+    width: 60px;
+    height: 60px;
+    background-color: #0d6efd; /* Azul Bootstrap */
+    color: white;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.2s;
+}
+.a11y-trigger-btn:hover { transform: scale(1.1); }
+.a11y-trigger-btn:focus { outline: 3px solid #ffc107; outline-offset: 2px; }
+
+/* 2. Estilo do Painel (O menu que abre) */
+.a11y-menu {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    z-index: 100000;
+    padding: 20px;
+    color: #212529;
+}
+.a11y-menu.hidden { display: none; }
+
+.a11y-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 10px;
+}
+.a11y-menu-header h2 { margin: 0; font-size: 1.25rem; font-weight: bold; }
+
+#a11y-close-btn {
+    background: #dc3545; color: white; border: none; border-radius: 4px;
+    width: 30px; height: 30px; cursor: pointer; font-weight: bold;
+}
+
+/* Estilo dos botões das opções */
+.a11y-toggle, #a11y-reset-btn {
+    display: block; width: 100%; margin-bottom: 10px; padding: 10px;
+    border: 2px solid #0d6efd; border-radius: 6px; background: white;
+    color: #0d6efd; font-weight: bold; cursor: pointer; transition: all 0.2s;
+}
+.a11y-toggle[aria-pressed="true"] { background: #0d6efd; color: white; }
+#a11y-reset-btn { margin-top: 15px; border-color: #6c757d; color: #495057; background: #f8f9fa; }
+
+/* =======================================================
+   REGRAS DE MODIFICAÇÃO (Ativadas pelo JavaScript)
+   ======================================================= */
+
+/* Alto Contraste - Altera cores de fundo e texto de todo o site */
+body.a11y-contrast, 
+body.a11y-contrast main, 
+body.a11y-contrast footer, 
+body.a11y-contrast header {
+    background-color: #121212 !important;
+    color: #ffffff !important;
+}
+body.a11y-contrast h1, 
+body.a11y-contrast h2, 
+body.a11y-contrast h3, 
+body.a11y-contrast p, 
+body.a11y-contrast li, 
+body.a11y-contrast td, 
+body.a11y-contrast th { 
+    color: #ffffff !important; 
+}
+body.a11y-contrast a { color: #ffd700 !important; }
+body.a11y-contrast .navbar { background-color: #000 !important; border-bottom: 1px solid #444; }
+body.a11y-contrast .table { color: #fff !important; border-color: #fff !important; }
+body.a11y-contrast .a11y-menu { background: #222 !important; border-color: #444; color: #fff !important; }
+
+/* Aumentar Texto */
+html.a11y-text-size { font-size: 130% !important; }
+
+/* Fonte Dislexia */
+body.a11y-dyslexia * {
+    font-family: 'Comic Sans MS', 'OpenDyslexic', Arial, sans-serif !important;
+    letter-spacing: 0.12em !important;
+    word-spacing: 0.16em !important;
+    line-height: 1.8 !important;
+}
+
+/* Destacar Links */
+body.a11y-highlight-links a {
+    text-decoration: underline !important;
+    text-decoration-color: #ffd700 !important;
+    text-decoration-thickness: 4px !important;
+    background-color: #000 !important;
+    color: #ffd700 !important;
+    padding: 2px 4px !important;
+    border-radius: 4px;
+}
+
+/* Pausar Animações */
+body.a11y-animations *, 
+body.a11y-animations *::before, 
+body.a11y-animations *::after {
+    animation-play-state: paused !important;
+    transition: none !important;
+}
