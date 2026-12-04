@@ -164,18 +164,54 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     // =========================================================================
-    // FUNCIONALIDADE 4: Botão Dinâmico "Voltar ao Topo" (Todas as páginas)
+    // FUNCIONALIDADE 4: Botão "Voltar ao Topo" com progresso da página
     // =========================================================================
-    const footer = document.querySelector("footer");
-    if (footer) {
-        const btnTopo = document.createElement("button");
-        btnTopo.type = "button";
-        btnTopo.className = "btn btn-outline-light btn-sm mt-2";
-        btnTopo.textContent = "Voltar ao topo da página";
-        btnTopo.setAttribute("aria-label", "Voltar ao topo da página");
-        btnTopo.addEventListener("click", () => {
-            window.scrollTo({ top: 0, behavior: "smooth" });
-        });
-        footer.appendChild(btnTopo);
-    }
+    const btnTopo = document.createElement("button");
+    btnTopo.type = "button";
+    btnTopo.className = "botao-voltar-topo";
+    btnTopo.setAttribute("aria-label", "Voltar ao topo da página");
+    btnTopo.hidden = true;
+    btnTopo.innerHTML = `
+        <svg class="progresso-pagina" viewBox="0 0 64 64" aria-hidden="true">
+            <circle class="progresso-pagina-fundo" cx="32" cy="32" r="29"></circle>
+            <circle class="progresso-pagina-valor" cx="32" cy="32" r="29"></circle>
+        </svg>
+        <svg class="icone-voltar-topo" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 19V5M6 11l6-6 6 6"></path>
+        </svg>
+    `;
+    document.body.appendChild(btnTopo);
+
+    const anelProgresso = btnTopo.querySelector(".progresso-pagina-valor");
+    const comprimentoAnel = anelProgresso.getTotalLength();
+    anelProgresso.style.strokeDasharray = `${comprimentoAnel}`;
+    anelProgresso.style.strokeDashoffset = `${comprimentoAnel}`;
+
+    let atualizacaoAgendada = false;
+    const atualizarProgressoPagina = () => {
+        const alturaPercorrivel = document.documentElement.scrollHeight - window.innerHeight;
+        const progresso = alturaPercorrivel > 0
+            ? Math.min(1, Math.max(0, window.scrollY / alturaPercorrivel))
+            : 0;
+
+        anelProgresso.style.strokeDashoffset = `${comprimentoAnel * (1 - progresso)}`;
+        btnTopo.hidden = window.scrollY < 160;
+        atualizacaoAgendada = false;
+    };
+
+    const agendarAtualizacao = () => {
+        if (!atualizacaoAgendada) {
+            atualizacaoAgendada = true;
+            window.requestAnimationFrame(atualizarProgressoPagina);
+        }
+    };
+
+    window.addEventListener("scroll", agendarAtualizacao, { passive: true });
+    window.addEventListener("resize", agendarAtualizacao);
+    atualizarProgressoPagina();
+
+    btnTopo.addEventListener("click", () => {
+        const movimentoReduzido = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: 0, behavior: movimentoReduzido ? "auto" : "smooth" });
+    });
 });
