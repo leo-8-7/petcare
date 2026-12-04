@@ -10,6 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const firstFocusable = focusableElements[0];
   const lastFocusable = focusableElements[focusableElements.length - 1];
 
+  if (!triggerBtn || !dialog) return;
   // 1. Lógica para Abrir e Fechar o menu
   const toggleMenu = (open) => {
     if (open) {

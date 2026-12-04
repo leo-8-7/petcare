@@ -95,7 +95,28 @@
         <p>PetCare - Cuidados para animais de estimação.</p>
         <p><a href="index.html">Voltar à página inicial</a></p>
     </footer>
+     <button id="a11y-trigger" class="a11y-trigger-btn" aria-expanded="false" aria-controls="a11y-menu-dialog" aria-label="Abrir Menu de Acessibilidade">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="currentColor" aria-hidden="true">
+            <path d="M12 2c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2zm9 7h-6v13h-2v-6h-2v6H9V9H3V7h18v2z"/>
+        </svg>
+    </button>
+
+    <div id="a11y-menu-dialog" class="a11y-menu hidden" role="dialog" aria-modal="true" aria-labelledby="a11y-menu-title">
+        <div class="a11y-menu-header">
+            <h2 id="a11y-menu-title">Acessibilidade</h2>
+            <button id="a11y-close-btn" aria-label="Fechar Menu">X</button>
+        </div>
+        <div class="a11y-menu-content">
+            <button class="a11y-toggle" data-action="toggle-contrast" aria-pressed="false">Alto Contraste</button>
+            <button class="a11y-toggle" data-action="toggle-text-size" aria-pressed="false">Aumentar Texto</button>
+            <button class="a11y-toggle" data-action="toggle-dyslexia" aria-pressed="false">Modo Dislexia</button>
+            <button class="a11y-toggle" data-action="toggle-animations" aria-pressed="false">Pausar Animações</button>
+            <button class="a11y-toggle" data-action="toggle-highlight-links" aria-pressed="false">Destacar Links</button>
+            <button id="a11y-reset-btn">Repor Definições</button>
+        </div>
+    </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
         <script src="js/script.js"></script>
+        <script src="Menu assesiblidade/acessibilidade.js"></script>
 </body>
 </html>
