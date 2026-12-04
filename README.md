@@ -63,4 +63,5 @@ Valódia Júnior Pedro Quizunda a22608605:
 E1: 2, 3 (index.html).
 E5: 1, 2, 3, 4, 5.
 E6: 1, 2, 3, 4, 5.
+E8: 3.
 
