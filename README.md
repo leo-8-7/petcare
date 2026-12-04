@@ -59,4 +59,9 @@ André Fernandes:
 
 Maria Leonor Pacheco Pereira a22604558: E1: 1, 3 (contacto.html), 4 (2 imgs, alt em todas), 5. E2: 2, 3, 4, 5. E3. E6: 1, 2, 3. E8: 5.
 
-Valódia Júnior Pedro Quizunda a22608605: 
+Valódia Júnior Pedro Quizunda a22608605:
+E1: 2, 3 (index.html).
+E5: 1, 2, 3, 4, 5.
+E6: 1, 2, 3, 4, 5.
+E8: 3.
+
