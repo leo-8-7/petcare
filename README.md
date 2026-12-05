@@ -67,3 +67,5 @@ E5: 1, 2, 3, 4, 5.
 E6: 1, 2, 3, 4, 5.
 E8: 3.
 
+- Documentação: elaboração dos guias de alterações e organização de três README por pasta de validação, com trabalho realizado, métodos e resultados, apresentação e upload.
+- Correção do index (5 de dezembro de 2026): uniformização das quatro imagens de cães com a mesma grelha responsiva e proporção 4:3; ajuste de `sizes` para a largura de apresentação e verificação em ecrãs pequenos e grandes. O enquadramento usa `object-fit: cover`, sem deformar as fotografias.
